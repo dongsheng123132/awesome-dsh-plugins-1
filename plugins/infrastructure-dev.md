@@ -58,6 +58,9 @@
 - [user-management](https://github.com/weibaohui/user-management) — 用户管理：给 dsh web 加登录门禁，未登录访问弹登录/注册页，首个注册者自动成为管理员；管理员可管理用户/角色，带登录与访问审计 ⭐1 · `dsh plugin add @weibaohui/user-management`
 - [dsh-privacy-guard](https://github.com/amwangfan/dsh-privacy-guard) — 隐私保护：本地网关凭据脱敏与流式还原、豁免白名单、加密密钥管理、凭据保护模型入口，内置 Qwen2.5-0.5B 本地模型探针与泄密探测沙箱及部署控制 · `dsh plugin add github:amwangfan/dsh-privacy-guard`
 
+- [dsh-lsp-actions](https://github.com/PerryLink/dsh-lsp-actions) — 基于语言服务器的诊断、格式化、补全、代码动作、符号、签名帮助、内联提示与重命名工具 · `dsh plugin add dsh-lsp-actions`
+- [dsh-session-sync](https://github.com/PerryLink/dsh-session-sync) — 跨设备 DSH 会话同步：专用 Git 镜像、追加式保留冲突解决、/sync 命令与 sync_* 工具 · `dsh plugin add dsh-session-sync`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🌐 浏览器 / 搜索](browser-search.md) · [返回目录](../README.md) · [下一类: 🎮 娱乐 / 其他](fun-other.md) →
