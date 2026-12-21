@@ -11,6 +11,8 @@
 - [mcp-bridge](https://github.com/WongJingGitt/mcp-bridge) — MCP 浏览器桥接，让网页端 AI 调用 MCP 工具 ⭐44
 - [dsh-acp-for-bitfun](https://github.com/bobleer/dsh-acp-for-bitfun) — BitFun 与 DSH 的 ACP 交互对接 ⭐10 · `dsh plugin add dsh-acp-for-bitfun`
 
+- [dsh-mcp-panel](https://github.com/PerryLink/dsh-mcp-panel) — 官方 DSH MCP 客户端的管理控制台：/mcp 命令提供健康诊断与流水线试调用，设置页的 MCP 页签管理服务器；写入需审批并自动备份 · `dsh plugin add dsh-mcp-panel`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🧩 技能类 Skills](skills.md) · [返回目录](../README.md) · [下一类: 🎨 Web UI / 皮肤 / 主题](ui-themes.md) →
