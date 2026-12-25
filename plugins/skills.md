@@ -22,6 +22,8 @@
 - [dsh-amphoreus](https://github.com/xi-kari/dsh-amphoreus) — 把 δ-me13（翁法罗斯）13 张角色技能卡变成席位工作区：逐席主题与壁纸、首轮注入技能卡、对话表情、每席记忆与预设、Alt+数字切席、派发与移交总览画布；技能套件从本地目录读取，不随插件打包 ⭐6 · `dsh plugin add dsh-amphoreus`
 - [skills-management](https://github.com/weibaohui/skills-management) — 技能市场：一个页面管理本机所有 coding agent 的技能，一键收编进 DSH 用户库；内置 6600+ 技能市场，支持注入开销（≈token）统计与模型可见性治理 ⭐44 · `dsh plugin add @weibaohui/skills-management`
 
+- [dsh-plugin-guide](https://github.com/PerryLink/dsh-plugin-guide) — DSH 插件质量实践指南：ENTRY 检查、FLOW 旅程与 BOOST 实践；社区指南，非认证或排名 · `dsh plugin add dsh-plugin-guide`
+
 <!-- nav:start -->
 ---
 ← [上一类: 🛠️ 工具类 Tools](tools.md) · [返回目录](../README.md) · [下一类: 🔌 MCP 接入](mcp.md) →
